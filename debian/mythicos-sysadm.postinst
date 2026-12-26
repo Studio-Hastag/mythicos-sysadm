@@ -1,0 +1,25 @@
+#!/bin/sh
+set -e
+
+move() {
+    if [ -f "$1" ]; then
+        mkdir -p "$(dirname "$2")"
+        mv -f "$1" "$2"
+    fi
+}
+
+# First installation only: take over the settings left by mintsysadm
+if [ "$1" = "configure" ] && [ -z "$2" ]; then
+    move /etc/default/grub.d/98_mintsysadm.cfg /etc/default/grub.d/98_mythicos-sysadm.cfg
+    move /etc/X11/Xsession.d/90_mintsysadm /etc/X11/Xsession.d/90_mythicos-sysadm
+    move /etc/systemd/sleep.conf.d/90-mintsysadm.conf /etc/systemd/sleep.conf.d/90-mythicos-sysadm.conf
+    for f in kernels.conf cleanup.conf; do
+        move /etc/linuxmint/mintsysadm/$f /etc/mythicos/mythicos-sysadm/$f
+    done
+    move /var/lib/linuxmint/mintsysadm/kernel-cleanup-history.jsonl /var/lib/mythicos/mythicos-sysadm/kernel-cleanup-history.jsonl
+    rm -f /etc/apt/apt.conf.d/99-mintsysadm-keep-kernels
+fi
+
+#DEBHELPER#
+
+exit 0

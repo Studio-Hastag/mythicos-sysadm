@@ -1,0 +1,7 @@
+debian/.debhelper
+debian/files
+debian/*substvars*
+debian/*debhelper*
+debian/mythicos-sysadm
+*.ui~
+usr/share/locale

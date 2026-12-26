@@ -1,0 +1,1016 @@
+# Korean translation for linuxmint
+# Copyright (c) 2025 Rosetta Contributors and Canonical Ltd 2025
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-10-26 13:35+0000\n"
+"PO-Revision-Date: 2026-12-14 10:50+0000\n"
+"Last-Translator: Park JungKyu <bagjunggyu@gmail.com>\n"
+"Language-Team: Korean <ko@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: generate_desktop_files:26 generate_desktop_files:74
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:99
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:362
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:58
+msgid "System Administration"
+msgstr "시스템 관리"
+
+#: generate_desktop_files:26
+msgid "Configure the system"
+msgstr "시스템 설정"
+
+#: generate_desktop_files:26
+msgid ""
+"system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
+"bernate;hybrid;swap;resume"
+msgstr ""
+"system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
+"bernate;hybrid;swap;resume;시스템;관리;부팅;그러브;커널;환경;변수;잠자기;절전;최대 "
+"절전;하이브리드;병행;스왑;최대 절전 복귀"
+
+#: generate_desktop_files:36
+msgid "Account details"
+msgstr "계정 정보"
+
+#: generate_desktop_files:36
+msgid "User account and password"
+msgstr "사용자 계정 및 비밀번호"
+
+#: generate_desktop_files:36
+msgid "user;account;password;avatar"
+msgstr "user;account;password;avatar;사용자;계정;비밀번호;아바타"
+
+#: generate_desktop_files:47 usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:1
+msgid "Users"
+msgstr "사용자"
+
+#: generate_desktop_files:47
+msgid "Add or remove users"
+msgstr "사용자 추가 및 제거"
+
+#: generate_desktop_files:47
+msgid "users;accounts"
+msgstr "users;accounts;사용자;계정"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:123
+msgid "Add a boot argument"
+msgstr "부팅 인수 추가"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:123
+msgid "If the argument is not recognized by the kernel it will be ignored."
+msgstr "커널이 아규먼트를 인식하지 못하면 무시됩니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:138
+msgid "Add an environment variable"
+msgstr "환경 변수 더하기"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:138
+msgid "Enter the variable in NAME=VALUE format."
+msgstr "NAME=VALUE 형식으로 변수 입력하기."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:167
+msgid "Quit"
+msgstr "끝내기"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:179
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:360
+msgid "About"
+msgstr "정보"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:269
+msgid ""
+"Running update-grub...\n"
+"\n"
+msgstr ""
+"update-grub 실행 중...\n"
+"\n"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:270
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:756
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:62
+msgid "Processing..."
+msgstr "처리 중..."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:333
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:803
+msgid "Success"
+msgstr "성공"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:335
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:807
+msgid "Error"
+msgstr "오류"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:347
+msgid "Boot arguments cannot include space characters."
+msgstr "부팅 인수에는 공백 문자를 포함할 수 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:353
+msgid "Environment variables must use the NAME=VALUE format."
+msgstr "환경 변수는 NAME=VALUE 형식이어야 합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:247
+msgid "All kernels"
+msgstr "모든 커널"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:253
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:760
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:878
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:60
+msgid "Close"
+msgstr "닫기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:255
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:437
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:498
+msgid "Protect"
+msgstr "보호"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:259
+msgid "Protected kernels are never removed during cleanup."
+msgstr "보호된 커널은 정리 과정에서 제거되지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:262
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:434
+msgid "Install"
+msgstr "설치"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:270
+msgid "Series"
+msgstr "시리즈"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:272
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:284
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:298
+msgid "All"
+msgstr "모두"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:282
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:374
+msgid "Flavor"
+msgstr "플레이버"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:296
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:375
+msgid "Status"
+msgstr "상태"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:299
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:317
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:486
+msgid "Active"
+msgstr "활성"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:300
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:315
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:484
+msgid "Active, protected"
+msgstr "활성, 보호됨"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:301
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:323
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:492
+msgid "Installed"
+msgstr "설치됨"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:304
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:321
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:490
+msgid "Installed, protected"
+msgstr "설치됨, 보호됨"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:306
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:326
+msgid "Available"
+msgstr "사용 가능"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:373
+msgid "Version"
+msgstr "버전"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:384
+msgid "Links"
+msgstr "링크"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:386
+msgid "Bug reports"
+msgstr "버그 리포트"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:392
+msgid "Changelog"
+msgstr "변경 내역"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:434
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:622
+msgid "Remove"
+msgstr "제거"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:437
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:496
+msgid "Unprotect"
+msgstr "보호 해제"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:606
+msgid "This kernel cannot be removed."
+msgstr "이 커널은 제거할 수 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:616
+#, python-format
+msgid "Remove kernel %s?"
+msgstr "%s 커널을 제거할까요?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:619
+#, python-format
+msgid ""
+"The following packages will be removed:\n"
+"%s"
+msgstr ""
+"해당 패키지들을 제거합니다:\n"
+"%s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:646
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:665
+msgid "There are no older kernels to remove."
+msgstr "제거할 이전 커널이 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:682
+msgid "Remove older kernels?"
+msgstr "이전 커널을 제거할까요?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:687
+msgid ""
+"The following packages will be removed. The active kernel and tracked "
+"metapackages are protected."
+msgstr "해당 패키지들이 제거됩니다. 현재 사용 중인 커널과 추적 대상 메타패키지는 제외됩니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:700
+msgid "Packages to keep"
+msgstr "보관할 패키지"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:705
+msgid "Packages to remove"
+msgstr "제거할 패키지"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:709
+msgid "Clean up"
+msgstr "정리"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:720
+msgid "Cleaning up kernels"
+msgstr "커널 정리"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:744
+msgid ""
+"Starting kernel cleanup...\n"
+"\n"
+msgstr ""
+"커널 정리 시작합니다...\n"
+"\n"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:753
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:61
+msgid "Result:"
+msgstr "결과:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:866
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:872
+msgid "Kernel cleanup history"
+msgstr "커널 정리 기록"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:867
+msgid "No cleanup has run yet."
+msgstr "아직 정리한 적 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:943
+#, python-format
+msgid "%d packages removed"
+msgstr "%d개 패키지들을 제거합니다"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:945
+#, python-format
+msgid ", %d skipped"
+msgstr ", %d개 건너뜀"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:973
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:22
+msgid "Active kernel:"
+msgstr "사용 중인 커널:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:974
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:986
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1045
+msgid "Unknown"
+msgstr "알 수 없음"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:979
+msgid "Tracked series:"
+msgstr "추적 중인 시리즈:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:985
+msgid "Versions kept per tracked series:"
+msgstr "추적 대상 시리즈별로 보관된 버전:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1007
+msgid "Kernel version"
+msgstr "커널 버전"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1014
+msgid "Package name"
+msgstr "패키지 이름"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1048
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:436
+msgid "None"
+msgstr "없음"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1059
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1141
+msgid "LTS"
+msgstr "LTS"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1063
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1145
+msgid "Edge"
+msgstr "최신"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1065
+msgid "(manually tracked)"
+msgstr "(수동 추적)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1075
+msgid "Unknown date"
+msgstr "알 수 없는 날짜"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1158
+msgid "Long Term Support"
+msgstr "장기 지원(LTS)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1159
+msgid "This is the most stable series. Recommended for most users."
+msgstr "가장 안정적인 시리즈입니다. 대부분의 사용자에게 권장합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1162
+msgid "Hardware Enablement"
+msgstr "하드웨어 지원 강화(HWE)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1163
+msgid "This series is recommended for newer hardware."
+msgstr "이 시리즈는 최신 하드웨어에 권장됩니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1165
+msgid ""
+"This series sometimes provides newer kernels than the HWE series but without "
+"support for proprietary drivers."
+msgstr "이 시리즈는 HWE 시리즈보다 더 최신 커널을 제공하는 경우가 있지만, 독점 드라이버에 대한 지원은 포함하지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1167
+msgid "This series is not officially supported."
+msgstr "이 시리즈는 공식적으로 지원되지는 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1177
+msgid "Manually tracked"
+msgstr "수동으로 추적 중"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1179
+msgid "Tracked"
+msgstr "추적 중"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1205
+#, python-format
+msgid "Installed kernels: %d"
+msgstr "설치한 커널: %d"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1219
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1280
+msgid "Untrack"
+msgstr "추적 해제"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1223
+msgid "Track"
+msgstr "추적"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1234
+msgid "Mark as untracked"
+msgstr "추적 해제로 표시"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1241
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1305
+msgid "Mark as tracked"
+msgstr "추적 중으로 표시"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1272
+#, python-format
+msgid "Stop tracking the %s series?"
+msgstr "%s 시리즈의 추적을 중지할까요?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1276
+msgid ""
+"Without tracking, this computer will no longer receive security updates for "
+"this kernel series."
+msgstr "추적을 수행하지 않을 경우, 이 컴퓨터는 해당 커널 시리즈에 대한 보안 업데이트를 더 이상 받지 않게 됩니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1296
+#, python-format
+msgid "Mark the %s series as tracked?"
+msgstr "%s 시리즈를 추적 중으로 표시할까요?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1300
+msgid ""
+"This series will be considered manually tracked. It is your responsibility "
+"to ensure that an appropriate metapackage is installed or that kernel "
+"updates are handled another way."
+msgstr ""
+"이 시리즈는 수동으로 추적하는 것으로 간주됩니다. 적절한 메타 패키지가 설치되어 있는지 확인하거나, 커널 업데이트가 다른 방식으로 "
+"처리되도록 하는 것은 사용자의 책임입니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:104
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:285
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:41
+msgid "Suspend"
+msgstr "절전"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:105
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:43
+msgid "Hibernate"
+msgstr "최대 절전"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:106
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:45
+msgid "Suspend then hibernate"
+msgstr "절전 후 최대 절전"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:107
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:47
+msgid "Hybrid sleep"
+msgstr "병행 절전"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:130
+msgid "Suspend-to-idle (s2idle)"
+msgstr "유휴 상태 절전 (s2idle)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:131
+msgid "Suspend-to-RAM (S3)"
+msgstr "RAM 절전 (S3)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:132
+msgid "Shallow (S1)"
+msgstr "얕은 절전 (S1)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:146
+msgid "Platform (the firmware powers off)"
+msgstr "플랫폼 (펌웨어가 전원을 끔)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:147
+msgid "Shutdown (the kernel powers off)"
+msgstr "끄기 (커널이 전원을 끔)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:211
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:223
+msgid "Default"
+msgstr "기본"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:213
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:225
+#, python-format
+msgid "Default — %s"
+msgstr "기본 — %s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:288
+msgid "The kernel does not support suspend."
+msgstr "커널이 절전 모드를 지원하지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:292
+msgid "The kernel supports suspend."
+msgstr "커널이 절전 모드를 지원합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:293
+#, python-format
+msgid "The kernel supports suspend. Method in use: %s."
+msgstr "커널이 절전 모드를 지원합니다. 사용 중인 방식: %s."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:297
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:298
+msgid "Kernel support"
+msgstr "커널 지원"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:297
+msgid "The kernel supports hibernation."
+msgstr "커널이 최대 절전 모드를 지원합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:298
+msgid "The kernel does not support hibernation."
+msgstr "커널이 최대 절전 모드를 지원하지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:313
+msgid "Secure Boot"
+msgstr "보안 부팅"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:315
+msgid "Secure Boot is enabled and the kernel lockdown prevents hibernation."
+msgstr "보안 부팅이 활성화되어 있고 커널 잠금 기능으로 인해 최대 절전 모드를 사용할 수 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:317
+msgid "Secure Boot is enabled but the kernel lockdown is not active."
+msgstr "보안 부팅이 활성화되어 있지만 커널 잠금은 활성화되어 있지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:318
+msgid "Secure Boot is disabled."
+msgstr "보안 부팅이 비활성화되어 있습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:323
+msgid "Swap"
+msgstr "스왑"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:323
+msgid "No swap partition or swap file is in use."
+msgstr "스왑 파티션이나 스왑 파일이 사용되고 있지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:332
+#, python-format
+msgid "Swap area in %s"
+msgstr "%s의 스왑 크기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:340
+#, python-format
+msgid "The swap area (%(swap)s) is smaller than the memory (%(ram)s)."
+msgstr "스왑 크기가 (%(swap)s) 메모리 보다 작습니다 (%(ram)s)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:343
+#, python-format
+msgid ""
+"The swap area (%(swap)s) is at least as large as the memory (%(ram)s)."
+msgstr "스왑 크기는 (%(swap)s) 최소한 메모리와 같은 크기 여야 합니다 (%(ram)s)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:347
+msgid "Resume device"
+msgstr "최대 절전 복귀 장치"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:350
+#, python-format
+msgid "The resume device will be set to %s upon reboot."
+msgstr "다시 시작하면서 최대 절전 복귀 장치를 %s로 지정합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:354
+#, python-format
+msgid ""
+"The boot arguments (%s) do not match any swap partition or swap file in use."
+msgstr "부팅 인수(%s)가 현재 사용 중인 스왑 파티션이나 스왑 파일과 일치하지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:358
+msgid "The noresume kernel argument is set, which prevents hibernation."
+msgstr "noresume 커널 인수가 설정되어 있어 최대 절전 모드를 사용할 수 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:362
+msgid "No resume device is set."
+msgstr "최대 절전 복귀 장치를 지정하지 않았습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:379
+#, python-format
+msgid ""
+"The resume offset (%(current)d) does not match the start of %(path)s "
+"(%(expected)d)."
+msgstr "최대 절전 복귀 오프셋(%(current)d)이 %(path)s의 시작 위치(%(expected)d)와 일치하지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:381
+#, python-format
+msgid ""
+"The resume device (%(major)d:%(minor)d) does not match any swap partition or "
+"swap file in use."
+msgstr ""
+"최대 절전 복귀 장치가 (%(major)d:%(minor)d) 현재 사용 중인 스왑 파티션이나 스왑 파일과 일치하지 않습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:385
+#, python-format
+msgid ""
+"The resume device is set to the swap file %(path)s (offset %(offset)d)."
+msgstr "최대 절전 복귀 장치가 스왑 파일 %(path)s(오프셋 %(offset)d)로 지정되어 있습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:387
+#, python-format
+msgid "The resume device is set to %s."
+msgstr "최대 절전 복귀 장치를 %s로 지정했습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:396
+msgid "No problems detected"
+msgstr "발견한 문제 없음"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:396
+msgid "This computer looks ready for the sleep modes above."
+msgstr "이 컴퓨터는 위의 절전 모드를 사용할 준비가 된 것 같습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:409
+msgid "Set as resume device"
+msgstr "최대 절전 복귀 장치로 지정하기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:434
+msgid "The system could not be asked which sleep modes are available."
+msgstr "사용 가능한 잠자기 모드를 시스템에 조회할 수 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:54
+msgid ""
+"A password is needed to encrypt the home directory. Make sure to communicate "
+"it to the user."
+msgstr "홈 데릭토리를 암호화하려면 비밀번호가 필요합니다. 사용자에게 꼭 전달해 주세요."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+msgid "Full Name"
+msgstr "이름"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:4
+#: usr/share/mythicos-sysadm/settings_user.ui.h:1
+msgid "Username"
+msgstr "사용자 아이디"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:559
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:3
+msgid "Administrator"
+msgstr "관리자"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:7
+msgid "Encrypted Home Directory"
+msgstr "암호화된 홈 디렉토리"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:5
+#: usr/share/mythicos-sysadm/settings_user.ui.h:2
+msgid "Password"
+msgstr "비밀번호"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:90
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:199
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:204
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:582
+msgid "Cancel"
+msgstr "취소"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:90
+msgid "Add"
+msgstr "추가"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:112
+msgid ""
+"Invalid username. Only lowercase letters, numbers, hyphens and underscores "
+"are allowed."
+msgstr "형식에 맞지 않는 사용자 아이디입니다. 소문자, 숫자, 하이픈 및 언더스코어만 가능합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:116
+msgid "This username is already taken."
+msgstr "이 사용자아이디는 이미 쓰이고 있습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:126
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:171
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:177
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:554
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:560
+msgid "The password must be at least 8 characters long."
+msgstr "비밀번호는 최소 8자 이상이어야 합니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:157
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:533
+msgid "Change Password"
+msgstr "비밀번호 바꾸기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:160
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "New password"
+msgstr "새 비밀번호"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:160
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "Confirm password"
+msgstr "비밀번호 확인"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:165
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:246
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:548
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:660
+msgid "Show password"
+msgstr "비밀번호 보이기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:194
+msgid "An error occurred. The password was not changed."
+msgstr "오류가 생겼습니다. 비밀번호가 바뀌지 않았습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:200
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:583
+msgid "Generate a password"
+msgstr "비밀번호 만들기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:201
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:584
+msgid "Change"
+msgstr "바꾸기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:243
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:657
+msgid "Hide password"
+msgstr "비밀번호 감추기"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:257
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:681
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:682
+msgid "Passwords do not match"
+msgstr "비밀번호가 맞지 않습니다"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:321
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:105
+msgid "Browse for more pictures..."
+msgstr "다른 사진 찾아보기..."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:349
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:110
+msgid "Remove picture"
+msgstr "사진 제거"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:472
+msgid "Never"
+msgstr "안 함"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:483
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:184
+msgid "No password set"
+msgstr "비밀번호가 설정되지 않았습니다"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:485
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:186
+msgid "Set at login"
+msgstr "로그인 시 설정"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:499
+msgid "This user is currently logged in."
+msgstr "이 사용자는 현재 로그인했습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:506
+msgid ""
+"The user's home directory is encrypted. To preserve access to the encrypted "
+"directory, only the user should change this password."
+msgstr ""
+"사용자의 홈 디렉토리가 암호화 되었습니다. 암호화 된 디렉토리의 접근 설정을 보호하기 위해서, 해당 사용자만 이 비밀번호를 바꿀 수 "
+"있습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:521
+#, python-format
+msgid ""
+"Are you sure you want to permanently delete %s and all the files associated "
+"with this user?"
+msgstr "%s 및 해당 사용자와 관련된 모든 파일을 영구적으로 삭제하시겠습니까?"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:67
+#: usr/share/mythicos-sysadm/settings_user.ui.h:3
+msgid "Account Details"
+msgstr "계정 정보"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:100
+msgid "Take a photo..."
+msgstr "사진을 선택하세요..."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:202
+msgid "Take a Picture"
+msgstr "사진 찍기"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:205
+msgid "Capture"
+msgstr "캡처"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:228
+msgid "Accessing the webcam..."
+msgstr "웹캠에 접근 중..."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:249
+msgid "Mirror Picture"
+msgstr "사진 좌우 반전"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:256
+msgid "Zoom:"
+msgstr "확대/축소:"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:329
+msgid "The webcam couldn't be accessed."
+msgstr "웹캠에 접근할 수 없습니다."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "Current password"
+msgstr "현재 비밀번호를 입력하세요"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:628
+msgid "Wrong password"
+msgstr "잘못된 비밀번호입니다"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:632
+msgid "Internal Error"
+msgstr "내부 오류"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:648
+msgid "An error occurred. Your password was not changed."
+msgstr "오류가 생겼습니다. 비밀번호가 바뀌지 않았습니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:2
+msgid "Add a new user..."
+msgstr "새 사용자 추가..."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:6
+msgid "Last Login"
+msgstr "마지막 로그인"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:8
+msgid "Remove this user..."
+msgstr "이 사용자 제거..."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:9
+msgid "Boot menu"
+msgstr "부팅 메뉴"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:10
+msgid "Show the menu"
+msgstr "메뉴 보이기"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:11
+msgid ""
+"The menu will always be shown if multiple operating systems are installed."
+msgstr "이 메뉴는 여러 운영체제가 설치된 경우 나타납니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:12
+msgid "Delay before booting the default selection (seconds)"
+msgstr "기본 부팅 메뉴 대기 시간(초)"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:13
+msgid "Set the delay to -1 if you want the menu to show indefinitely."
+msgstr "대기 시간 없이 메뉴를 항상 보이게 하려면 시간을 -1로 설정하시면 됩니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:14
+msgid "0"
+msgstr "0"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:15
+msgid "Remember the last selected choice as the default"
+msgstr "마지막으로 선택한 메뉴를 기본 선택으로 기억합니다"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:16
+msgid "Boot parameters"
+msgstr "부팅 파라미터"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:17
+msgid "The computer booted with the following parameters:"
+msgstr "부팅할 때 사용한 파라미터:"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:18
+msgid ""
+"In addition to the system configuration you can set your own parameters in "
+"the list below"
+msgstr "시스템 기본 설정 외에 사용자가 직접 파라미터를 아래 목록에 지정할 수 있습니다"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:19
+msgid "Press Save and reboot the computer for changes to take effect."
+msgstr "바뀐 내용을 적용하려면 저장을 누르고 컴퓨터를 다시 시작하면 됩니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:20
+msgid "Save"
+msgstr "저장"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:21
+msgid "Boot Menu"
+msgstr "부팅 메뉴"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:23
+msgid "Kernel series"
+msgstr "커널 시리즈"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:24
+msgid ""
+"No kernel series are tracked. This computer may not receive kernel security "
+"updates.\n"
+msgstr "추적 중인 커널 시리즈가 없습니다. 이 컴퓨터는 커널 보안 업데이트를 받지 못할 수도 있습니다.\n"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:26
+msgid "View all kernels"
+msgstr "모든 커널 보기"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:27
+msgid "Automatic cleanup"
+msgstr "자동 정리"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:28
+msgid "Cleanup runs weekly."
+msgstr "매주 정리하기."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:29
+msgid "Remove older kernels automatically"
+msgstr "이전 커널 자동 제거"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:30
+msgid "Number of installed kernels to keep in each tracked series"
+msgstr "추적 중인 각 시리즈에서 유지할 설치된 커널 수"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:31
+msgid "The active kernel and tracked metapackages are always protected."
+msgstr "사용 중인 커널과 추적 대상 메타패키지는 항상 보호됩니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:32
+msgid "History"
+msgstr "기록"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:33
+msgid "Clean up now"
+msgstr "지금 정리"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:34
+msgid "Kernels"
+msgstr "커널"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:35
+msgid "Environment variables"
+msgstr "환경 변수"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:36
+msgid "Set system-wide environment variables using the NAME=VALUE format."
+msgstr "NAME=VALUE 형식을 사용하여 시스템 전체 환경 변수를 설정합니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:37
+msgid "Log out and log back in for changes to take effect."
+msgstr "적용하시려면 로그아웃 & 로그인하세요."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:38
+msgid "Environment Variables"
+msgstr "환경 변수"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:39
+msgid "Allowed sleep modes"
+msgstr "사용할 잠자기 모드"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:40
+msgid "Choose the sleep modes you want to allow."
+msgstr "사용할 잠자기 모드를 선택합니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:42
+msgid ""
+"Keeps the session in memory (RAM). The computer is still running but uses "
+"only a bit of power."
+msgstr "세션을 메모리(RAM)에 유지합니다. 컴퓨터가 계속 켜져 있지만 전력을 아주 조금만 사용합니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:44
+msgid "Saves the session to disk (Swap). Shuts down the computer."
+msgstr "세션을 디스크(스왑)에 저장합니다. 컴퓨터의 전원을 끕니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:46
+msgid ""
+"Suspends for a while (systemd decides how long, based on battery power), "
+"then hibernates."
+msgstr "일정 시간 절전 상태 유지 후(배터리 잔량에 따라 systemd가 시간 결정) 최대 절전으로 전환합니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:48
+msgid "Suspends but also saves the session to disk (Swap)."
+msgstr "절전 모드로 전환하는 동시에 세션을 디스크(스왑)에도 저장합니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:49
+msgid "Suspend method"
+msgstr "절전 방식"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:50
+msgid ""
+"This is the method used to suspend the computer. Only the methods offered by "
+"your BIOS/firmware can be chosen."
+msgstr "컴퓨터를 절전 모드로 전환할 때 사용하는 방식입니다. BIOS/펌웨어에서 지원하는 방식만 선택할 수 있습니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:51
+msgid "Hibernation method"
+msgstr "최대 절전 방식"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:52
+msgid "This is method used to power off the computer during hibernation."
+msgstr "최대 절전 모드일 때 컴퓨터의 전원을 끄는 데 사용하는 방식입니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:53
+msgid "Current state"
+msgstr "현재 상태"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:54
+msgid "Fix any detected issues to make allowed sleep modes available."
+msgstr "잠자기 모드를 사용할 수 있도록 발견한 문제를 해결합니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:55
+msgid "Available sleep modes"
+msgstr "사용 가능한 잠자기 모드"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:56
+msgid "These sleep modes should work right now."
+msgstr "이 잠자기 모드들은 지금 바로 사용할 수 있습니다."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:57
+msgid "Sleep Modes"
+msgstr "잠자기 모드"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:59
+msgid "Updating the boot menu"
+msgstr "부팅 메뉴 업데이트"

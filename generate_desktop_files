@@ -1,0 +1,84 @@
+#!/usr/bin/python3
+
+DOMAIN = "mythicos-sysadm"
+PATH = "/usr/share/locale"
+
+import os
+import gettext
+import sys
+from mythiccommon import additionalfiles
+
+os.environ['LANGUAGE'] = "en_US.UTF-8"
+gettext.install(DOMAIN, PATH)
+
+prefix = "[Desktop Entry]\n"
+
+suffix = """Exec=pkexec mythicos-sysadm
+Icon=mythicos-sysadm
+Terminal=false
+X-MultipleArgs=false
+Type=Application
+Categories=GNOME;GTK;System;Settings;X-GNOME-SystemSettings;X-GNOME-Settings-Panel;XFCE;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;
+X-GNOME-Settings-Panel=system-administration
+StartupWMClass=mythicos-sysadm
+"""
+additionalfiles.generate(DOMAIN, PATH, "usr/share/applications/mythicos-sysadm.desktop", prefix, _("System Administration"), _("Configure the system"), suffix, keywords=_("system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hibernate;hybrid;swap;resume")) # type: ignore
+
+suffix = """Exec=mythicos-sysadm-settings-user
+Icon=mythicos-sysadm-settings-user
+Terminal=false
+Type=Application
+Categories=Settings;
+NotShowIn=GNOME;KDE;
+StartupWMClass=mythicos-sysadm-settings-user
+"""
+additionalfiles.generate(DOMAIN, PATH, "usr/share/applications/mythicos-sysadm-settings-user.desktop", prefix, _("Account details"), _("User account and password"), suffix, keywords=_("user;account;password;avatar")) # type: ignore
+
+suffix = """Exec=pkexec mythicos-sysadm --users
+Icon=mythicos-sysadm-users
+Terminal=false
+X-MultipleArgs=false
+Type=Application
+Categories=GNOME;GTK;System;Settings;X-GNOME-SystemSettings;X-GNOME-Settings-Panel;XFCE;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;
+X-GNOME-Settings-Panel=system-administration
+NotShowIn=GNOME;KDE;
+"""
+additionalfiles.generate(DOMAIN, PATH, "usr/share/applications/mythicos-sysadm-users.desktop", prefix, _("Users"), _("Add or remove users"), suffix, keywords=_("users;accounts")) # type: ignore
+
+prefix = """<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+
+  <vendor>Studio Hastag</vendor>
+  <vendor_url>https://hastag.fr/</vendor_url>
+
+  <action id="com.mythicos.sysadm">
+    <icon_name>mythicos-sysadm</icon_name>
+"""
+
+suffix = """
+    <defaults>
+      <allow_any>auth_admin_keep</allow_any>
+      <allow_inactive>auth_admin_keep</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/bin/mythicos-sysadm</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+"""
+POLICY = "usr/share/polkit-1/actions/com.mythicos.sysadm.policy"
+
+compat_prefix = """
+  <action id="com.mythicos.sysadm.compat">
+    <icon_name>mythicos-sysadm</icon_name>
+"""
+
+compat_suffix = suffix.replace("/usr/bin/mythicos-sysadm<", "/usr/bin/" + "mint" + "sysadm<") + """
+</policyconfig>
+"""
+
+# The second action covers callers of the old command name (pkexec mintsysadm)
+additionalfiles.generate_polkit_policy(DOMAIN, PATH, POLICY, prefix, _("System Administration"), suffix) # type: ignore
+additionalfiles.generate_polkit_policy(DOMAIN, PATH, POLICY, compat_prefix, _("System Administration"), compat_suffix, append=True) # type: ignore

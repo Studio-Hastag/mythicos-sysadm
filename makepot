@@ -1,0 +1,7 @@
+#!/bin/bash
+
+intltool-extract --type=gettext/glade usr/share/mythicos-sysadm/mythicos-sysadm.ui
+intltool-extract --type=gettext/glade usr/share/mythicos-sysadm/settings_user.ui
+xgettext --language=Python --keyword=_ --keyword=N_ --output=mythicos-sysadm.pot usr/bin/mythicos-sysadm generate_desktop_files usr/lib/mythicos/mythicos-sysadm/*.py  usr/share/mythicos-sysadm/mythicos-sysadm.ui.h usr/share/mythicos-sysadm/settings_user.ui.h
+rm -f usr/share/mythicos-sysadm/mythicos-sysadm.ui.h
+rm -f usr/share/mythicos-sysadm/settings_user.ui.h

@@ -1,0 +1,5 @@
+#!/bin/bash
+
+sudo rm -rf /usr/lib/mythicos/mythicos-sysadm
+sudo cp -R usr /
+mythicos-sysadm-settings-user

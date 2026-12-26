@@ -1,0 +1,7 @@
+usr/bin/mythicos-sysadm-settings-user usr/bin/cinnamon-settings-user
+usr/bin/mythicos-sysadm usr/bin/mintsysadm
+usr/bin/mythicos-sysadm-settings-user usr/bin/mintsysadm-settings-user
+usr/bin/cinnamon-settings-user usr/bin/cinnade-settings-user
+usr/share/icons/hicolor/scalable/apps/mythicos-sysadm.svg usr/share/icons/hicolor/scalable/apps/mintsysadm.svg
+usr/share/icons/hicolor/scalable/apps/mythicos-sysadm-users.svg usr/share/icons/hicolor/scalable/apps/mintsysadm-users.svg
+usr/share/icons/hicolor/scalable/apps/mythicos-sysadm-settings-user.svg usr/share/icons/hicolor/scalable/apps/mintsysadm-settings-user.svg

@@ -1,0 +1,1057 @@
+# Bulgarian translation for linuxmint
+# Copyright (c) 2025 Rosetta Contributors and Canonical Ltd 2025
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-10-26 13:35+0000\n"
+"PO-Revision-Date: 2026-11-24 04:36+0000\n"
+"Last-Translator: Peyu Yovev <Unknown>\n"
+"Language-Team: Bulgarian <bg@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: generate_desktop_files:26 generate_desktop_files:74
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:99
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:362
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:58
+msgid "System Administration"
+msgstr "Администрация на системата"
+
+#: generate_desktop_files:26
+msgid "Configure the system"
+msgstr "Конфигуриране на системата"
+
+#: generate_desktop_files:26
+msgid ""
+"system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
+"bernate;hybrid;swap;resume"
+msgstr ""
+"система;администрация;стартиране;grub;ядро;среда;променливи;заспиване;приспив"
+"ане;хиберниране;хибрид;swap;подновяване"
+
+#: generate_desktop_files:36
+msgid "Account details"
+msgstr "Данни за акаунта"
+
+#: generate_desktop_files:36
+msgid "User account and password"
+msgstr "Потребителски акаунт и парола"
+
+#: generate_desktop_files:36
+msgid "user;account;password;avatar"
+msgstr "потребител;акаунт;парола;аватар"
+
+#: generate_desktop_files:47 usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:1
+msgid "Users"
+msgstr "Потребители"
+
+#: generate_desktop_files:47
+msgid "Add or remove users"
+msgstr "Добави или премахни потребители"
+
+#: generate_desktop_files:47
+msgid "users;accounts"
+msgstr "потребители;акаунти"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:123
+msgid "Add a boot argument"
+msgstr "Добавяне на аргумент при стартиране"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:123
+msgid "If the argument is not recognized by the kernel it will be ignored."
+msgstr "Ако аргумента не бъде разпознат, системното ядро ще го игнорира."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:138
+msgid "Add an environment variable"
+msgstr "Добави променлива на системата"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:138
+msgid "Enter the variable in NAME=VALUE format."
+msgstr "Въведете променливата във формат ИМЕ=СТОЙНОСТ."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:167
+msgid "Quit"
+msgstr "Изход"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:179
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:360
+msgid "About"
+msgstr "Относно"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:269
+msgid ""
+"Running update-grub...\n"
+"\n"
+msgstr ""
+"Стартиране на update-grub...\n"
+"\n"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:270
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:756
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:62
+msgid "Processing..."
+msgstr "Обработване..."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:333
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:803
+msgid "Success"
+msgstr "Успех"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:335
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:807
+msgid "Error"
+msgstr "Грешка"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:347
+msgid "Boot arguments cannot include space characters."
+msgstr "Boot аргументите не могат да включват интервали."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:353
+msgid "Environment variables must use the NAME=VALUE format."
+msgstr "Променливите на системата трябва да са във формат ИМЕ=СТОЙНОСТ"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:247
+msgid "All kernels"
+msgstr "Всички ядра"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:253
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:760
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:878
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:60
+msgid "Close"
+msgstr "Затвори"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:255
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:437
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:498
+msgid "Protect"
+msgstr "Защита"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:259
+msgid "Protected kernels are never removed during cleanup."
+msgstr "Защитените ядре не се премахват никога по време на почистване."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:262
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:434
+msgid "Install"
+msgstr "Инсталиране"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:270
+msgid "Series"
+msgstr "Серии"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:272
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:284
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:298
+msgid "All"
+msgstr "Всички"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:282
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:374
+msgid "Flavor"
+msgstr "Вид"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:296
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:375
+msgid "Status"
+msgstr "Състояние"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:299
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:317
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:486
+msgid "Active"
+msgstr "Активно"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:300
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:315
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:484
+msgid "Active, protected"
+msgstr "Активно, защитено"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:301
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:323
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:492
+msgid "Installed"
+msgstr "Инсталирани"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:304
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:321
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:490
+msgid "Installed, protected"
+msgstr "Инсталирано, защитено"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:306
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:326
+msgid "Available"
+msgstr "Налично"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:373
+msgid "Version"
+msgstr "Версия"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:384
+msgid "Links"
+msgstr "Връзки"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:386
+msgid "Bug reports"
+msgstr "Отчети за грешки"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:392
+msgid "Changelog"
+msgstr "Списък с промените"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:434
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:622
+msgid "Remove"
+msgstr "Премахване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:437
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:496
+msgid "Unprotect"
+msgstr "Премахване на защитата"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:606
+msgid "This kernel cannot be removed."
+msgstr "Ядрото не може да бъде премахнато."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:616
+#, python-format
+msgid "Remove kernel %s?"
+msgstr "Птрмахване на ядро %s?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:619
+#, python-format
+msgid ""
+"The following packages will be removed:\n"
+"%s"
+msgstr ""
+"Следните пакети ще бъдат премахнати:\n"
+"%s?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:646
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:665
+msgid "There are no older kernels to remove."
+msgstr "Няма стараи ядра за премахване."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:682
+msgid "Remove older kernels?"
+msgstr "Премахване на стари ядра?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:687
+msgid ""
+"The following packages will be removed. The active kernel and tracked "
+"metapackages are protected."
+msgstr ""
+"Следните пакети ще бъдат премахнати. Активното ядро и следените метапакети "
+"са защитени."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:700
+msgid "Packages to keep"
+msgstr "Пакети за запазване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:705
+msgid "Packages to remove"
+msgstr "Пакети за премахване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:709
+msgid "Clean up"
+msgstr "Почистване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:720
+msgid "Cleaning up kernels"
+msgstr "Почистване на ядра"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:744
+msgid ""
+"Starting kernel cleanup...\n"
+"\n"
+msgstr ""
+"Стартиране почистване...\n"
+"\n"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:753
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:61
+msgid "Result:"
+msgstr "Резултат:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:866
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:872
+msgid "Kernel cleanup history"
+msgstr "История на почистването на ядра"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:867
+msgid "No cleanup has run yet."
+msgstr "Почистване още не е било стартирано"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:943
+#, python-format
+msgid "%d packages removed"
+msgstr "%d пакета са премахнати"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:945
+#, python-format
+msgid ", %d skipped"
+msgstr ", %d пропуснати"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:973
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:22
+msgid "Active kernel:"
+msgstr "Активно ядро:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:974
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:986
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1045
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:979
+msgid "Tracked series:"
+msgstr "Проследени серии:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:985
+msgid "Versions kept per tracked series:"
+msgstr "Запазени версии по проследени серии:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1007
+msgid "Kernel version"
+msgstr "Версия на ядро"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1014
+msgid "Package name"
+msgstr "Име на пакета"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1048
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:436
+msgid "None"
+msgstr "Без"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1059
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1141
+msgid "LTS"
+msgstr "LTS"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1063
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1145
+msgid "Edge"
+msgstr "Най-ново"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1065
+msgid "(manually tracked)"
+msgstr "(ръчно проследено)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1075
+msgid "Unknown date"
+msgstr "Неизвестна дата"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1158
+msgid "Long Term Support"
+msgstr "Дългосрочна поддръжка"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1159
+msgid "This is the most stable series. Recommended for most users."
+msgstr "Това е най-стаблната серия. Препоръчва се за повечето потребители."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1162
+msgid "Hardware Enablement"
+msgstr "Хардуерно подпомагане"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1163
+msgid "This series is recommended for newer hardware."
+msgstr "Тази серия се препоръчва за най-нов хардуер."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1165
+msgid ""
+"This series sometimes provides newer kernels than the HWE series but without "
+"support for proprietary drivers."
+msgstr ""
+"Тази серия понякога доставя по-нови ядра от HWE серията, но без поддръжка на "
+"затворени драйвери."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1167
+msgid "This series is not officially supported."
+msgstr "Тази серия не се поддържа официално."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1177
+msgid "Manually tracked"
+msgstr "Ръчно проследяване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1179
+msgid "Tracked"
+msgstr "Проследяване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1205
+#, python-format
+msgid "Installed kernels: %d"
+msgstr "Инсталирани ядра: %d"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1219
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1280
+msgid "Untrack"
+msgstr "Отказ от следене"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1223
+msgid "Track"
+msgstr "Следене"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1234
+msgid "Mark as untracked"
+msgstr "Маркирай като отказ от следване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1241
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1305
+msgid "Mark as tracked"
+msgstr "Маркирай като последвано"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1272
+#, python-format
+msgid "Stop tracking the %s series?"
+msgstr "Спиране следването на серия %s?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1276
+msgid ""
+"Without tracking, this computer will no longer receive security updates for "
+"this kernel series."
+msgstr ""
+"Без проследяване този компютър няма да получава повече актуализации по "
+"сигурността за ядрото от тази серия."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1296
+#, python-format
+msgid "Mark the %s series as tracked?"
+msgstr "Да маркирам ли серия %s като проследена?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1300
+msgid ""
+"This series will be considered manually tracked. It is your responsibility "
+"to ensure that an appropriate metapackage is installed or that kernel "
+"updates are handled another way."
+msgstr ""
+"Тази серия ще се счита за ръчно проследена. Ваша е отговорността да се "
+"убедите че правилните метапакети са инсталирани, или да се справяте с "
+"актуализациите по друг начин."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:104
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:285
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:41
+msgid "Suspend"
+msgstr "Приспиване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:105
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:43
+msgid "Hibernate"
+msgstr "Хиберниране"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:106
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:45
+msgid "Suspend then hibernate"
+msgstr "Приспи, после хибернирай"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:107
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:47
+msgid "Hybrid sleep"
+msgstr "Хибридно заспиване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:130
+msgid "Suspend-to-idle (s2idle)"
+msgstr "Suspend-to-idle (s2idle)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:131
+msgid "Suspend-to-RAM (S3)"
+msgstr "Suspend-to-RAM (S3)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:132
+msgid "Shallow (S1)"
+msgstr "Shallow (S1)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:146
+msgid "Platform (the firmware powers off)"
+msgstr "Platform (изключване на фирмуеъра)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:147
+msgid "Shutdown (the kernel powers off)"
+msgstr "Изключване (ядрото се изключва)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:211
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:223
+msgid "Default"
+msgstr "Стандартно"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:213
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:225
+#, python-format
+msgid "Default — %s"
+msgstr "Стандартно — %s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:288
+msgid "The kernel does not support suspend."
+msgstr "Ядрото не поддържа заспиване."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:292
+msgid "The kernel supports suspend."
+msgstr "Ядрото поддържа заспиване."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:293
+#, python-format
+msgid "The kernel supports suspend. Method in use: %s."
+msgstr "Ядрото поддържа заспиване. Метод: %s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:297
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:298
+msgid "Kernel support"
+msgstr "Поддръжка на ядро"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:297
+msgid "The kernel supports hibernation."
+msgstr "Ядрото поддържа хибернация."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:298
+msgid "The kernel does not support hibernation."
+msgstr "Ядрото не поддържа хибернация."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:313
+msgid "Secure Boot"
+msgstr "Secure Boot"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:315
+msgid "Secure Boot is enabled and the kernel lockdown prevents hibernation."
+msgstr "Secure Boot е включен и заключването на ядрото забранява хибернация."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:317
+msgid "Secure Boot is enabled but the kernel lockdown is not active."
+msgstr "Secure Boot е включен, но заключването на ядрото не е активно."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:318
+msgid "Secure Boot is disabled."
+msgstr "Secure Boot е изключен."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:323
+msgid "Swap"
+msgstr "Swap"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:323
+msgid "No swap partition or swap file is in use."
+msgstr "Няма налични Swap дял или файл."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:332
+#, python-format
+msgid "Swap area in %s"
+msgstr "Swap пространство в %s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:340
+#, python-format
+msgid "The swap area (%(swap)s) is smaller than the memory (%(ram)s)."
+msgstr "Swap пространството (%(swap)s) е по-малко от паметта (%(ram)s)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:343
+#, python-format
+msgid ""
+"The swap area (%(swap)s) is at least as large as the memory (%(ram)s)."
+msgstr ""
+"Swap пространството (%(swap)s) е поне толкова голямо, колкото е паметта "
+"(%(ram)s)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:347
+msgid "Resume device"
+msgstr "Възобнови устройството"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:350
+#, python-format
+msgid "The resume device will be set to %s upon reboot."
+msgstr "Възобновеното устройство ще бъде зададено като %s при рестарта."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:354
+#, python-format
+msgid ""
+"The boot arguments (%s) do not match any swap partition or swap file in use."
+msgstr ""
+"Аргументите за стартиране (%s) не съвпадат с никой swap дял или файл."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:358
+msgid "The noresume kernel argument is set, which prevents hibernation."
+msgstr ""
+"Зададен е noresume аргумент на ядрото, който предотвратява хибернация."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:362
+msgid "No resume device is set."
+msgstr "За устройството е зададено без възобновяване."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:379
+#, python-format
+msgid ""
+"The resume offset (%(current)d) does not match the start of %(path)s "
+"(%(expected)d)."
+msgstr ""
+"Офсета за възобновяване (%(current)d) не съвпада със старта на %(path)s "
+"(%(expected)d)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:381
+#, python-format
+msgid ""
+"The resume device (%(major)d:%(minor)d) does not match any swap partition or "
+"swap file in use."
+msgstr ""
+"Възобновяването на устройство (%(major)d:%(minor)d) не съвпада с нито един "
+"swap дял или файл.Възобновя"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:385
+#, python-format
+msgid ""
+"The resume device is set to the swap file %(path)s (offset %(offset)d)."
+msgstr ""
+"Възобновяването на устройството е зададено със swap файл %(path)s (offset "
+"%(offset)d)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:387
+#, python-format
+msgid "The resume device is set to %s."
+msgstr "Възобновяването на устройство е зададено за %s."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:396
+msgid "No problems detected"
+msgstr "Няма засечени проблеми"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:396
+msgid "This computer looks ready for the sleep modes above."
+msgstr "Компютъра изглежда готово за описаните режими на заспиване."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:409
+msgid "Set as resume device"
+msgstr "Зададено като устройство за възобновяване"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:434
+msgid "The system could not be asked which sleep modes are available."
+msgstr ""
+"Системата не може да бъде попитана кои методи за приспиване са налични."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:54
+msgid ""
+"A password is needed to encrypt the home directory. Make sure to communicate "
+"it to the user."
+msgstr ""
+"Нужна е парола за отключване на домашната папка. Убедете се че потребителя я "
+"знае."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+msgid "Full Name"
+msgstr "Пълно име"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:4
+#: usr/share/mythicos-sysadm/settings_user.ui.h:1
+msgid "Username"
+msgstr "Потребителско име"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:559
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:3
+msgid "Administrator"
+msgstr "Администратор"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:7
+msgid "Encrypted Home Directory"
+msgstr "Криптирана домашна папка"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:5
+#: usr/share/mythicos-sysadm/settings_user.ui.h:2
+msgid "Password"
+msgstr "Парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:90
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:199
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:204
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:582
+msgid "Cancel"
+msgstr "Отказ"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:90
+msgid "Add"
+msgstr "Добавяне"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:112
+msgid ""
+"Invalid username. Only lowercase letters, numbers, hyphens and underscores "
+"are allowed."
+msgstr ""
+"Невалидно потребителско име. Допустими са само малки букви, цифри, тирета и "
+"долни черти."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:116
+msgid "This username is already taken."
+msgstr "Потребителското име е вече заето."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:126
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:171
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:177
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:554
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:560
+msgid "The password must be at least 8 characters long."
+msgstr "Паролата трябва да е дълга поне 8 знака."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:157
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:533
+msgid "Change Password"
+msgstr "Промяна на парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:160
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "New password"
+msgstr "Нова парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:160
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "Confirm password"
+msgstr "Повторете паролата"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:165
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:246
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:548
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:660
+msgid "Show password"
+msgstr "Покажи паролата"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:194
+msgid "An error occurred. The password was not changed."
+msgstr "Получи се грешка. Паролата не беше променена."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:200
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:583
+msgid "Generate a password"
+msgstr "Генерирай парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:201
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:584
+msgid "Change"
+msgstr "Промяна"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:243
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:657
+msgid "Hide password"
+msgstr "Скрий паролата"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:257
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:681
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:682
+msgid "Passwords do not match"
+msgstr "Паролите не съвпадат"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:321
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:105
+msgid "Browse for more pictures..."
+msgstr "Преглед на други изображения"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:349
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:110
+msgid "Remove picture"
+msgstr "Премахване на снимката"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:472
+msgid "Never"
+msgstr "Никога"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:483
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:184
+msgid "No password set"
+msgstr "Няма зададена парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:485
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:186
+msgid "Set at login"
+msgstr "Задай за вход"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:499
+msgid "This user is currently logged in."
+msgstr "Потребителя е вписан."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:506
+msgid ""
+"The user's home directory is encrypted. To preserve access to the encrypted "
+"directory, only the user should change this password."
+msgstr ""
+"Потребителската папка е криптирана. За да се запази достъпа до криптираната "
+"директория, само потребителя трябва да сменя тази парола."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:521
+#, python-format
+msgid ""
+"Are you sure you want to permanently delete %s and all the files associated "
+"with this user?"
+msgstr ""
+"Сигурни ли сте, че искате окончателно да изтриете %s и всички файлове "
+"асоциирани с потребителя?"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:67
+#: usr/share/mythicos-sysadm/settings_user.ui.h:3
+msgid "Account Details"
+msgstr "Данни за акаунта"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:100
+msgid "Take a photo..."
+msgstr "Направи снимка…"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:202
+msgid "Take a Picture"
+msgstr "Направи снимка"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:205
+msgid "Capture"
+msgstr "Снимка"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:228
+msgid "Accessing the webcam..."
+msgstr "Отваряне на камерата..."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:249
+msgid "Mirror Picture"
+msgstr "Огледална картина"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:256
+msgid "Zoom:"
+msgstr "Увеличаване:"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:329
+msgid "The webcam couldn't be accessed."
+msgstr "Камерата не може да бъде отворена."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "Current password"
+msgstr "Текуща парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:628
+msgid "Wrong password"
+msgstr "Грешна парола"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:632
+msgid "Internal Error"
+msgstr "Вътрешна грешка"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:648
+msgid "An error occurred. Your password was not changed."
+msgstr "Получи се грешка. Паролата ви не беше сменена."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:2
+msgid "Add a new user..."
+msgstr "Добавяне на нов потребител..."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:6
+msgid "Last Login"
+msgstr "Последно вписване"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:8
+msgid "Remove this user..."
+msgstr "Премахване на този потребител..."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:9
+msgid "Boot menu"
+msgstr "Boot меню"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:10
+msgid "Show the menu"
+msgstr "Покажи менюто"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:11
+msgid ""
+"The menu will always be shown if multiple operating systems are installed."
+msgstr ""
+"Менюто ще се показва винаги, ако има инсталирана повече от една операционна "
+"система."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:12
+msgid "Delay before booting the default selection (seconds)"
+msgstr ""
+"Забавяне прид да се зареди стандартната операционна система (в секунди)"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:13
+msgid "Set the delay to -1 if you want the menu to show indefinitely."
+msgstr ""
+"Задайте забавянето на -1 ако искате менюто да бъде показвано неограничено."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:14
+msgid "0"
+msgstr "0"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:15
+msgid "Remember the last selected choice as the default"
+msgstr "Запомни последно направения избор за стандартен"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:16
+msgid "Boot parameters"
+msgstr "Boot параметри"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:17
+msgid "The computer booted with the following parameters:"
+msgstr "Компютъра ще стартира със следните параметри:"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:18
+msgid ""
+"In addition to the system configuration you can set your own parameters in "
+"the list below"
+msgstr ""
+"В допълнение към системната конфигурация, от списъка по-долу може да "
+"зададете ваши параметри"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:19
+msgid "Press Save and reboot the computer for changes to take effect."
+msgstr ""
+"Натиснете запази и рестартирайте компютъра за да има ефект от промените."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:20
+msgid "Save"
+msgstr "Запиши"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:21
+msgid "Boot Menu"
+msgstr "Boot меню"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:23
+msgid "Kernel series"
+msgstr "Серии на ядро"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:24
+msgid ""
+"No kernel series are tracked. This computer may not receive kernel security "
+"updates.\n"
+msgstr ""
+"Няма серии на ядро, които да се проследяват. Този компютър може да не "
+"получава актуализции на ядрото по сигурността.\n"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:26
+msgid "View all kernels"
+msgstr "Преглед на всички ядра"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:27
+msgid "Automatic cleanup"
+msgstr "Автоматично почистване"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:28
+msgid "Cleanup runs weekly."
+msgstr "Почистването стартира ежеседмично."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:29
+msgid "Remove older kernels automatically"
+msgstr "Автоматично премахване на стари ядра"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:30
+msgid "Number of installed kernels to keep in each tracked series"
+msgstr "Брой на инсталирани ядра, които да се запазват от всяка серия"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:31
+msgid "The active kernel and tracked metapackages are always protected."
+msgstr "Активното ядро и проследените метапакети са винаги защитени."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:32
+msgid "History"
+msgstr "История"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:33
+msgid "Clean up now"
+msgstr "Почисти сега"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:34
+msgid "Kernels"
+msgstr "Ядра"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:35
+msgid "Environment variables"
+msgstr "Променливи на средата"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:36
+msgid "Set system-wide environment variables using the NAME=VALUE format."
+msgstr ""
+"Задайте системни променливи на средата, използвайки формат ИМЕ=СТОЙНОСТ."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:37
+msgid "Log out and log back in for changes to take effect."
+msgstr "Отпишете се и се впишете за да влязат в сила промените."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:38
+msgid "Environment Variables"
+msgstr "Променливи на средата"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:39
+msgid "Allowed sleep modes"
+msgstr "Разрешени модели за приспиване"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:40
+msgid "Choose the sleep modes you want to allow."
+msgstr "Изберете моделите за приспиване, които искате да разрешите."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:42
+msgid ""
+"Keeps the session in memory (RAM). The computer is still running but uses "
+"only a bit of power."
+msgstr ""
+"Запазване на сесията в паметта (RAM). Компютъра работи, но използва малко "
+"мощност."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:44
+msgid "Saves the session to disk (Swap). Shuts down the computer."
+msgstr "Запазване на сесията в диска (Swap). Изключва компютъра."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:46
+msgid ""
+"Suspends for a while (systemd decides how long, based on battery power), "
+"then hibernates."
+msgstr ""
+"Заспиване за малко (systemd определя за колко дълго, според заряда на "
+"батерията) и после хиберниране."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:48
+msgid "Suspends but also saves the session to disk (Swap)."
+msgstr "Заспиване със запазване на сесията на диска (Swap)."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:49
+msgid "Suspend method"
+msgstr "Метод на заспиване"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:50
+msgid ""
+"This is the method used to suspend the computer. Only the methods offered by "
+"your BIOS/firmware can be chosen."
+msgstr ""
+"Това е метода на приспиване на компютъра. Само методи предлагани от вашия "
+"BIOS/firmware могат да бъдат избирани."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:51
+msgid "Hibernation method"
+msgstr "Метод на хиберниране"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:52
+msgid "This is method used to power off the computer during hibernation."
+msgstr ""
+"Това е метода, използван за изключване на компютъра по време на хибернация."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:53
+msgid "Current state"
+msgstr "Текущо състояние"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:54
+msgid "Fix any detected issues to make allowed sleep modes available."
+msgstr ""
+"Поправка на всички засечени проблеми, за може всички разрешени модели на "
+"заспиване да станат достъпни."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:55
+msgid "Available sleep modes"
+msgstr "Достъпни модели на приспиване"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:56
+msgid "These sleep modes should work right now."
+msgstr "Моделите на приспиване вече трябва да работят."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:57
+msgid "Sleep Modes"
+msgstr "Модели на приспиване"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:59
+msgid "Updating the boot menu"
+msgstr "Актуализиране на boot менюто"

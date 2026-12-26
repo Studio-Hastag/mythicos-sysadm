@@ -1,0 +1,1046 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MYADMIN\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 13:35+0000\n"
+"PO-Revision-Date: 2026-10-30 19:45+0000\n"
+"Last-Translator: K9 <Unknown>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+"Language: lv\n"
+
+#: generate_desktop_files:26 generate_desktop_files:74
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:99
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:362
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:58
+msgid "System Administration"
+msgstr "Sistēmas administrēšana"
+
+#: generate_desktop_files:26
+msgid "Configure the system"
+msgstr "Konfigurēt sistēmu"
+
+#: generate_desktop_files:26
+msgid ""
+"system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
+"bernate;hybrid;swap;resume"
+msgstr ""
+"sistēma;administrācija;sāknēšana;grub;kodols;vide;mainīgie;miegs;pārtraukšana"
+";hibernācija;hibrīds;maiņa;atsākšana"
+
+#: generate_desktop_files:36
+msgid "Account details"
+msgstr "Konts informācija"
+
+#: generate_desktop_files:36
+msgid "User account and password"
+msgstr "Lietotāja konts un parole"
+
+#: generate_desktop_files:36
+msgid "user;account;password;avatar"
+msgstr "lietotājs;konts;parole;avatars"
+
+#: generate_desktop_files:47 usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:1
+msgid "Users"
+msgstr "Lietotāji"
+
+#: generate_desktop_files:47
+msgid "Add or remove users"
+msgstr "Pievienot vai noņemt lietotājus"
+
+#: generate_desktop_files:47
+msgid "users;accounts"
+msgstr "lietotāji;konti"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:123
+msgid "Add a boot argument"
+msgstr "Pievienot sāknēšanas argumentu"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:123
+msgid "If the argument is not recognized by the kernel it will be ignored."
+msgstr "Ja kodols neatzīst argumentu, tas tiks ignorēts."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:138
+msgid "Add an environment variable"
+msgstr "Pievienot vides mainīgo"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:138
+msgid "Enter the variable in NAME=VALUE format."
+msgstr "Ievadiet mainīgo VĀRDS=VĒRTĪBA formātā."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:167
+msgid "Quit"
+msgstr "Iziet"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:179
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:360
+msgid "About"
+msgstr "Par"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:269
+msgid ""
+"Running update-grub...\n"
+"\n"
+msgstr ""
+"Darbina update-grub...\n"
+"\n"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:270
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:756
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:62
+msgid "Processing..."
+msgstr "Apstrādā..."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:333
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:803
+msgid "Success"
+msgstr "Veiksmīgi"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:335
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:807
+msgid "Error"
+msgstr "Kļūda"
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:347
+msgid "Boot arguments cannot include space characters."
+msgstr "Sāknēšanas argumentos nedrīkst būt atstarpes."
+
+#: usr/lib/mythicos/mythicos-sysadm/mythicos-sysadm.py:353
+msgid "Environment variables must use the NAME=VALUE format."
+msgstr "Vides mainīgajiem jāizmanto VĀRDS=VĒRTĪBA formāts."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:247
+msgid "All kernels"
+msgstr "Visi kodoli"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:253
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:760
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:878
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:60
+msgid "Close"
+msgstr "Aizvērt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:255
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:437
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:498
+msgid "Protect"
+msgstr "Aizsargāt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:259
+msgid "Protected kernels are never removed during cleanup."
+msgstr "Aizsargātie kodoli nekad netiek noņemti tīrīšanas laikā."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:262
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:434
+msgid "Install"
+msgstr "Instalēt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:270
+msgid "Series"
+msgstr "Sērija"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:272
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:284
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:298
+msgid "All"
+msgstr "Visi"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:282
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:374
+msgid "Flavor"
+msgstr "Veids"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:296
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:375
+msgid "Status"
+msgstr "Statuss"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:299
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:317
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:486
+msgid "Active"
+msgstr "Aktīvs"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:300
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:315
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:484
+msgid "Active, protected"
+msgstr "Aktīvs, aizsargāts"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:301
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:323
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:492
+msgid "Installed"
+msgstr "Instalēts"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:304
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:321
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:490
+msgid "Installed, protected"
+msgstr "Instalēts, aizsargāts"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:306
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:326
+msgid "Available"
+msgstr "Pieejams"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:373
+msgid "Version"
+msgstr "Versija"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:384
+msgid "Links"
+msgstr "Saites"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:386
+msgid "Bug reports"
+msgstr "Kļūdu ziņojumi"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:392
+msgid "Changelog"
+msgstr "Izmaiņu žurnāls"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:434
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:622
+msgid "Remove"
+msgstr "Noņemt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:437
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:496
+msgid "Unprotect"
+msgstr "Atcelt aizsardzību"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:606
+msgid "This kernel cannot be removed."
+msgstr "Šo kodolu nevar noņemt."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:616
+#, python-format
+msgid "Remove kernel %s?"
+msgstr "Noņemt kodolu %s?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:619
+#, python-format
+msgid ""
+"The following packages will be removed:\n"
+"%s"
+msgstr ""
+"Sekojošas pakotnes tiks noņemtas:\n"
+"%s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:646
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:665
+msgid "There are no older kernels to remove."
+msgstr "Nav vecāku kodolu, ko noņemt."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:682
+msgid "Remove older kernels?"
+msgstr "Noņemt vecākus kodolus?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:687
+msgid ""
+"The following packages will be removed. The active kernel and tracked "
+"metapackages are protected."
+msgstr ""
+"Sekojošas pakotnes tiks noņemtas. Aktīvais kodols un izsekotās metapakotnes "
+"ir aizsargātas."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:700
+msgid "Packages to keep"
+msgstr "Paturamas pakotnes"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:705
+msgid "Packages to remove"
+msgstr "Noņemamas pakotnes"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:709
+msgid "Clean up"
+msgstr "Iztīrīt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:720
+msgid "Cleaning up kernels"
+msgstr "Kodolu tīrīšana"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:744
+msgid ""
+"Starting kernel cleanup...\n"
+"\n"
+msgstr ""
+"Sāk kodolu tīrīšanu...\n"
+"\n"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:753
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:61
+msgid "Result:"
+msgstr "Rezultāts:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:866
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:872
+msgid "Kernel cleanup history"
+msgstr "Kodolu tīrīšanas vēsture"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:867
+msgid "No cleanup has run yet."
+msgstr "Tīrīšana vēl nav veikta."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:943
+#, python-format
+msgid "%d packages removed"
+msgstr "%d pakotnes noņemtas"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:945
+#, python-format
+msgid ", %d skipped"
+msgstr ", %d izlaistas"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:973
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:22
+msgid "Active kernel:"
+msgstr "Aktīvais kodols:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:974
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:986
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1045
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:979
+msgid "Tracked series:"
+msgstr "Izsekotā sērija:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:985
+msgid "Versions kept per tracked series:"
+msgstr "Paturētās versijas katrai izsekotajai sērijai:"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1007
+msgid "Kernel version"
+msgstr "Kodola versija"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1014
+msgid "Package name"
+msgstr "Pakotnes nosaukums"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1048
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:436
+msgid "None"
+msgstr "Nav"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1059
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1141
+msgid "LTS"
+msgstr "LTS"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1063
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1145
+msgid "Edge"
+msgstr "Edge"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1065
+msgid "(manually tracked)"
+msgstr "(manuāli izsekots)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1075
+msgid "Unknown date"
+msgstr "Nezināms datums"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1158
+msgid "Long Term Support"
+msgstr "Ilgtermiņa atbalsts"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1159
+msgid "This is the most stable series. Recommended for most users."
+msgstr "Šī ir visstabilākā sērija. Ieteicams vairumam lietotāju."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1162
+msgid "Hardware Enablement"
+msgstr "Aparatūras atbalsts"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1163
+msgid "This series is recommended for newer hardware."
+msgstr "Šī sērija ir ieteicama jaunākai aparatūrai."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1165
+msgid ""
+"This series sometimes provides newer kernels than the HWE series but without "
+"support for proprietary drivers."
+msgstr ""
+"Šī sērija dažkārt nodrošina jaunākus kodolus nekā HWE sērija, bet bez "
+"atbalsta īpašniekdriveriem."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1167
+msgid "This series is not officially supported."
+msgstr "Šī sērija netiek oficiāli atbalstīta."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1177
+msgid "Manually tracked"
+msgstr "Manuāli izsekots"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1179
+msgid "Tracked"
+msgstr "Izsekots"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1205
+#, python-format
+msgid "Installed kernels: %d"
+msgstr "Instalētie kodoli: %d"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1219
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1280
+msgid "Untrack"
+msgstr "Pārtraukt izsekošanu"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1223
+msgid "Track"
+msgstr "Izsekot"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1234
+msgid "Mark as untracked"
+msgstr "Atzīmēt kā neizsekotu"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1241
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1305
+msgid "Mark as tracked"
+msgstr "Atzīmēt kā izsekotu"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1272
+#, python-format
+msgid "Stop tracking the %s series?"
+msgstr "Pārtraukt %s sērijas izsekošanu?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1276
+msgid ""
+"Without tracking, this computer will no longer receive security updates for "
+"this kernel series."
+msgstr ""
+"Bez izsekošanas šis dators vairs nesaņems drošības atjauninājumus šai kodola "
+"sērijai."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1296
+#, python-format
+msgid "Mark the %s series as tracked?"
+msgstr "Atzīmēt %s sēriju kā izsekotu?"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_kernels.py:1300
+msgid ""
+"This series will be considered manually tracked. It is your responsibility "
+"to ensure that an appropriate metapackage is installed or that kernel "
+"updates are handled another way."
+msgstr ""
+"Šī sērija tiks uzskatīta par manuāli izsekotu. Jūsu pienākums ir nodrošināt, "
+"ka ir instalēta atbilstoša metapakotne vai ka kodola atjauninājumi tiek "
+"apstrādāti citādi."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:104
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:285
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:41
+msgid "Suspend"
+msgstr "Pārtraukšana"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:105
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:43
+msgid "Hibernate"
+msgstr "Hibernācija"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:106
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:45
+msgid "Suspend then hibernate"
+msgstr "Pārtraukšana un pēc tam hibernācija"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:107
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:47
+msgid "Hybrid sleep"
+msgstr "Hibrīda miega režīms"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:130
+msgid "Suspend-to-idle (s2idle)"
+msgstr "Apturēšana dīkstāvē (s2idle)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:131
+msgid "Suspend-to-RAM (S3)"
+msgstr "Apturēšana RAM atmiņā (S3)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:132
+msgid "Shallow (S1)"
+msgstr "Seklā (S1)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:146
+msgid "Platform (the firmware powers off)"
+msgstr "Platforma (programmaparatūra izslēdzas)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:147
+msgid "Shutdown (the kernel powers off)"
+msgstr "Izslēgšana (kodols izslēdzas)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:211
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:223
+msgid "Default"
+msgstr "Noklusējums"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:213
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:225
+#, python-format
+msgid "Default — %s"
+msgstr "Noklusējums — %s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:288
+msgid "The kernel does not support suspend."
+msgstr "Kodols neatbalsta apturēšanu."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:292
+msgid "The kernel supports suspend."
+msgstr "Kodols atbalsta apturēšanu."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:293
+#, python-format
+msgid "The kernel supports suspend. Method in use: %s."
+msgstr "Kodols atbalsta apturēšanu. Izmantotā metode: %s."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:297
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:298
+msgid "Kernel support"
+msgstr "Kodola atbalsts"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:297
+msgid "The kernel supports hibernation."
+msgstr "Kodols atbalsta hibernāciju."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:298
+msgid "The kernel does not support hibernation."
+msgstr "Kodols neatbalsta hibernāciju."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:313
+msgid "Secure Boot"
+msgstr "Drošā sāknēšana (Secure Boot)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:315
+msgid "Secure Boot is enabled and the kernel lockdown prevents hibernation."
+msgstr "Drošā sāknēšana ir ieslēgta, un kodola bloķēšana novērš hibernāciju."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:317
+msgid "Secure Boot is enabled but the kernel lockdown is not active."
+msgstr "Drošā sāknēšana ir ieslēgta, bet kodola bloķēšana nav aktīva."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:318
+msgid "Secure Boot is disabled."
+msgstr "Drošā sāknēšana ir atslēgta."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:323
+msgid "Swap"
+msgstr "Maiņvieta (Swap)"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:323
+msgid "No swap partition or swap file is in use."
+msgstr "Netiek izmantots neviens maiņvietas nodalījums vai maiņvietas fails."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:332
+#, python-format
+msgid "Swap area in %s"
+msgstr "Maiņvieta iekš %s"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:340
+#, python-format
+msgid "The swap area (%(swap)s) is smaller than the memory (%(ram)s)."
+msgstr "Maiņvietas apgabals (%(swap)s) ir mazāks nekā atmiņa (%(ram)s)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:343
+#, python-format
+msgid ""
+"The swap area (%(swap)s) is at least as large as the memory (%(ram)s)."
+msgstr ""
+"Maiņvietas apgabals (%(swap)s) ir vismaz tikpat liels kā atmiņa (%(ram)s)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:347
+msgid "Resume device"
+msgstr "Atsākšanas ierīce"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:350
+#, python-format
+msgid "The resume device will be set to %s upon reboot."
+msgstr "Pēc restartēšanas atsākšanas ierīce tiks iestatīta uz %s."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:354
+#, python-format
+msgid ""
+"The boot arguments (%s) do not match any swap partition or swap file in use."
+msgstr ""
+"Sāknēšanas argumenti (%s) neatbilst nevienam izmantotajam maiņvietas "
+"nodalījumam vai failam."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:358
+msgid "The noresume kernel argument is set, which prevents hibernation."
+msgstr "Ir iestatīts noresume kodola arguments, kas neļauj hibernēt."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:362
+msgid "No resume device is set."
+msgstr "Nav iestatīta neviena atsākšanas ierīce."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:379
+#, python-format
+msgid ""
+"The resume offset (%(current)d) does not match the start of %(path)s "
+"(%(expected)d)."
+msgstr ""
+"Atsākšanas nobīde (%(current)d) neatbilst %(path)s sākumam (%(expected)d)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:381
+#, python-format
+msgid ""
+"The resume device (%(major)d:%(minor)d) does not match any swap partition or "
+"swap file in use."
+msgstr ""
+"Atsākšanas ierīce (%(major)d:%(minor)d) neatbilst nevienam izmantotajam "
+"maiņvietas nodalījumam vai failam."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:385
+#, python-format
+msgid ""
+"The resume device is set to the swap file %(path)s (offset %(offset)d)."
+msgstr ""
+"Atsākšanas ierīce ir iestatīta uz maiņvietas failu %(path)s (nobīde "
+"%(offset)d)."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:387
+#, python-format
+msgid "The resume device is set to %s."
+msgstr "Atsākšanas ierīce ir iestatīta uz %s."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:396
+msgid "No problems detected"
+msgstr "Problēmas netika konstatētas"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:396
+msgid "This computer looks ready for the sleep modes above."
+msgstr "Šķiet, ka šis dators ir gatavs iepriekš minētajiem miega režīmiem."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:409
+msgid "Set as resume device"
+msgstr "Iestatīt kā atsākšanas ierīci"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_sleep_modes.py:434
+msgid "The system could not be asked which sleep modes are available."
+msgstr "Sistēmai nevarēja pajautāt, kuri miega režīmi ir pieejami."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:54
+msgid ""
+"A password is needed to encrypt the home directory. Make sure to communicate "
+"it to the user."
+msgstr ""
+"Lai šifrētu mājas direktoriju, ir nepieciešama parole. Noteikti paziņojiet "
+"to lietotājam."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+msgid "Full Name"
+msgstr "Pilns vārds"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:4
+#: usr/share/mythicos-sysadm/settings_user.ui.h:1
+msgid "Username"
+msgstr "Lietotājvārds"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:559
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:3
+msgid "Administrator"
+msgstr "Administrators"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:7
+msgid "Encrypted Home Directory"
+msgstr "Šifrēta mājas direktorija"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:61
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:5
+#: usr/share/mythicos-sysadm/settings_user.ui.h:2
+msgid "Password"
+msgstr "Parole"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:90
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:199
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:204
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:582
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:90
+msgid "Add"
+msgstr "Pievienot"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:112
+msgid ""
+"Invalid username. Only lowercase letters, numbers, hyphens and underscores "
+"are allowed."
+msgstr ""
+"Nederīgs lietotājvārds. Atļauti tikai mazie burti, cipari, defises un "
+"pasvītrojumi."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:116
+msgid "This username is already taken."
+msgstr "Šis lietotājvārds jau ir aizņemts."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:126
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:171
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:177
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:554
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:560
+msgid "The password must be at least 8 characters long."
+msgstr "Parolei jābūt vismaz 8 rakstzīmes garai."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:157
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:533
+msgid "Change Password"
+msgstr "Mainīt paroli"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:160
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "New password"
+msgstr "Jauna parole"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:160
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "Confirm password"
+msgstr "Apstiprināt paroli"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:165
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:246
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:548
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:660
+msgid "Show password"
+msgstr "Rādīt paroli"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:194
+msgid "An error occurred. The password was not changed."
+msgstr "Radās kļūda. Parole netika mainīta."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:200
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:583
+msgid "Generate a password"
+msgstr "Ģenerēt paroli"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:201
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:584
+msgid "Change"
+msgstr "Mainīt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:243
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:657
+msgid "Hide password"
+msgstr "Paslēpt paroli"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:257
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:681
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:682
+msgid "Passwords do not match"
+msgstr "Paroles nesakrīt"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:321
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:105
+msgid "Browse for more pictures..."
+msgstr "Pārlūkot citus attēlus..."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:349
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:110
+msgid "Remove picture"
+msgstr "Noņemt attēlu"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:472
+msgid "Never"
+msgstr "Nekad"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:483
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:184
+msgid "No password set"
+msgstr "Parole nav iestatīta"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:485
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:186
+msgid "Set at login"
+msgstr "Iestatīt pieslēgšanās brīdī"
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:499
+msgid "This user is currently logged in."
+msgstr "Šis lietotājs pašlaik ir pieslēdzies."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:506
+msgid ""
+"The user's home directory is encrypted. To preserve access to the encrypted "
+"directory, only the user should change this password."
+msgstr ""
+"Lietotāja mājas direktorija ir šifrēta. Lai saglabātu piekļuvi šifrētajai "
+"direktorijai, tikai lietotājam vajadzētu mainīt šo paroli."
+
+#: usr/lib/mythicos/mythicos-sysadm/page_users.py:521
+#, python-format
+msgid ""
+"Are you sure you want to permanently delete %s and all the files associated "
+"with this user?"
+msgstr ""
+"Vai tiešām vēlies neatgriezeniski dzēst %s un visus ar šo lietotāju "
+"saistītos failus?"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:67
+#: usr/share/mythicos-sysadm/settings_user.ui.h:3
+msgid "Account Details"
+msgstr "Kontu informācija"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:100
+msgid "Take a photo..."
+msgstr "Uzņemt fotoattēlu..."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:202
+msgid "Take a Picture"
+msgstr "Uzņemt attēlu"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:205
+msgid "Capture"
+msgstr "Uzņemt"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:228
+msgid "Accessing the webcam..."
+msgstr "Piekļūst tīmekļa kamerai..."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:249
+msgid "Mirror Picture"
+msgstr "Spoguļattēls"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:256
+msgid "Zoom:"
+msgstr "Tālummaiņa:"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:329
+msgid "The webcam couldn't be accessed."
+msgstr "Nevarēja piekļūt tīmekļa kamerai."
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:536
+msgid "Current password"
+msgstr "Pašreizējā parole"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:628
+msgid "Wrong password"
+msgstr "Nepareiza parole"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:632
+msgid "Internal Error"
+msgstr "Iekšēja kļūda"
+
+#: usr/lib/mythicos/mythicos-sysadm/settings_user.py:648
+msgid "An error occurred. Your password was not changed."
+msgstr "Radās kļūda. Jūsu parole netika mainīta."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:2
+msgid "Add a new user..."
+msgstr "Pievienot jaunu lietotāju..."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:6
+msgid "Last Login"
+msgstr "Pēdējā pieteikšanās"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:8
+msgid "Remove this user..."
+msgstr "Noņemt šo lietotāju..."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:9
+msgid "Boot menu"
+msgstr "Sāknēšanas izvēlne"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:10
+msgid "Show the menu"
+msgstr "Rādīt izvēlni"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:11
+msgid ""
+"The menu will always be shown if multiple operating systems are installed."
+msgstr ""
+"Ja ir instalētas vairākas operētājsistēmas, izvēlne vienmēr tiks rādīta."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:12
+msgid "Delay before booting the default selection (seconds)"
+msgstr "Aizkave pirms noklusējuma atlases sāknēšanas (sekundes)"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:13
+msgid "Set the delay to -1 if you want the menu to show indefinitely."
+msgstr ""
+"Iestatīt aizkavi uz -1, ja vēlies, lai izvēlne tiktu rādīta bezgalīgi."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:14
+msgid "0"
+msgstr "0"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:15
+msgid "Remember the last selected choice as the default"
+msgstr "Atcerēties pēdējo atlasīto izvēli kā noklusējumu"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:16
+msgid "Boot parameters"
+msgstr "Sāknēšanas parametri"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:17
+msgid "The computer booted with the following parameters:"
+msgstr "Dators tika sāknēts ar šādiem parametriem:"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:18
+msgid ""
+"In addition to the system configuration you can set your own parameters in "
+"the list below"
+msgstr ""
+"Papildus sistēmas konfigurācijai vari iestatīt savus parametrus tālāk "
+"redzamajā sarakstā"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:19
+msgid "Press Save and reboot the computer for changes to take effect."
+msgstr "Nospied saglabāt un pārstartē datoru, lai izmaiņas stātos spēkā."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:20
+msgid "Save"
+msgstr "Saglabāt"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:21
+msgid "Boot Menu"
+msgstr "Sāknēšanas izvēlne"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:23
+msgid "Kernel series"
+msgstr "Kodolu sērija"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:24
+msgid ""
+"No kernel series are tracked. This computer may not receive kernel security "
+"updates.\n"
+msgstr ""
+"Netiek izsekota neviena kodola sērija. Šis dators, iespējams, nesaņem kodola "
+"drošības atjauninājumus.\n"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:26
+msgid "View all kernels"
+msgstr "Skatīt visus kodolus"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:27
+msgid "Automatic cleanup"
+msgstr "Automātiskā tīrīšana"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:28
+msgid "Cleanup runs weekly."
+msgstr "Tīrīšana notiek reizi nedēļā."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:29
+msgid "Remove older kernels automatically"
+msgstr "Automātiski noņemt vecākus kodolus"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:30
+msgid "Number of installed kernels to keep in each tracked series"
+msgstr "Instalēto kodolu skaits, ko saglabāt katrā izsekotajā sērijā"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:31
+msgid "The active kernel and tracked metapackages are always protected."
+msgstr "Aktīvais kodols un izsekotās metapakotnes vienmēr ir aizsargātas."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:32
+msgid "History"
+msgstr "Vēsture"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:33
+msgid "Clean up now"
+msgstr "Tīrīt tūlīt"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:34
+msgid "Kernels"
+msgstr "Kodoli"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:35
+msgid "Environment variables"
+msgstr "Vides mainīgie"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:36
+msgid "Set system-wide environment variables using the NAME=VALUE format."
+msgstr ""
+"Iestati sistēmas mēroga vides mainīgos, izmantojot formātu VĀRDS=VĒRTĪBA."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:37
+msgid "Log out and log back in for changes to take effect."
+msgstr "Izraksties un piesakies atkārtoti, lai izmaiņas stātos spēkā."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:38
+msgid "Environment Variables"
+msgstr "Vides mainīgie"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:39
+msgid "Allowed sleep modes"
+msgstr "Atļautie miega režīmi"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:40
+msgid "Choose the sleep modes you want to allow."
+msgstr "Izvēlies miega režīmus, kurus vēlies atļaut."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:42
+msgid ""
+"Keeps the session in memory (RAM). The computer is still running but uses "
+"only a bit of power."
+msgstr ""
+"Saglabā sesiju atmiņā (RAM). Dators joprojām darbojas, bet patērē tikai "
+"nedaudz enerģijas."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:44
+msgid "Saves the session to disk (Swap). Shuts down the computer."
+msgstr "Saglabā sesiju diskā (Swap). Izslēdz datoru."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:46
+msgid ""
+"Suspends for a while (systemd decides how long, based on battery power), "
+"then hibernates."
+msgstr ""
+"Uz brīdi aptur darbību (systemd nosaka, cik ilgi, ņemot vērā akumulatora "
+"uzlādes līmeni), pēc tam pāriet hibernācijas režīmā."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:48
+msgid "Suspends but also saves the session to disk (Swap)."
+msgstr "Iemidzina, bet arī saglabā sesiju diskā (Swap)."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:49
+msgid "Suspend method"
+msgstr "Iemidzināšanas metode"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:50
+msgid ""
+"This is the method used to suspend the computer. Only the methods offered by "
+"your BIOS/firmware can be chosen."
+msgstr ""
+"Šī ir metode, kas tiek izmantota, lai apturētu datoru. Var izvēlēties tikai "
+"tās metodes, ko piedāvā BIOS/programmaparatūra."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:51
+msgid "Hibernation method"
+msgstr "Hibernācijas metode"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:52
+msgid "This is method used to power off the computer during hibernation."
+msgstr "Šī ir metode, ko izmanto datora izslēgšanai hibernācijas laikā."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:53
+msgid "Current state"
+msgstr "Pašreizējais stāvoklis"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:54
+msgid "Fix any detected issues to make allowed sleep modes available."
+msgstr ""
+"Novērs visas konstatētās problēmas, lai padarītu pieejamus atļautos miega "
+"režīmus."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:55
+msgid "Available sleep modes"
+msgstr "Pieejamie miega režīmi"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:56
+msgid "These sleep modes should work right now."
+msgstr "Šiem miega režīmiem vajadzētu darboties nekavējoties."
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:57
+msgid "Sleep Modes"
+msgstr "Miega režīmi"
+
+#: usr/share/mythicos-sysadm/mythicos-sysadm.ui.h:59
+msgid "Updating the boot menu"
+msgstr "Atjaunina sāknēšanas izvēlni"

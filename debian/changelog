@@ -1,0 +1,10 @@
+mythicos-sysadm (1.0.0) aurora; urgency=medium
+
+  * Fork of mintsysadm 1.1.4 (commit 1ad7c58).
+  * Rename everything to mythicos-sysadm, keep the old names as aliases.
+  * Add the cinnade-settings-user alias.
+  * Migrate settings from mintsysadm.
+  * Do not crash without /etc/upstream-release/lsb-release.
+  * Drop the unused GtkSource import.
+
+ -- Studio Hastag <contact@hastag.fr>  Sat, 26 Dec 2026 12:00:00 +0100
